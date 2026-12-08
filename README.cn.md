@@ -14,15 +14,25 @@ x install beets
 
 ## 代码洞察
 
-合计: **106,458** 行代码（覆盖前 5 种语言、共 **449** 个文件）。
+合计: **106,582** 行代码（覆盖前 5 种语言、共 **449** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 71,394 | 3,729 | 14,209 | 306 |
-| ReStructuredText | 16,792 | 0 | 4,929 | 125 |
+| Python | 71,493 | 3,744 | 14,229 | 306 |
+| ReStructuredText | 16,817 | 0 | 4,941 | 125 |
 | JavaScript | 8,147 | 1,766 | 1,831 | 4 |
 | Json | 7,825 | 0 | 0 | 10 |
 | Yaml | 1,049 | 25 | 27 | 4 |
+
+## OpenSSF Scorecard 评分
+
+总评分: **6.1 / 10**
+
+评分最低的几项:
+
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -32,35 +42,35 @@ x install beets
 
 ## 发布
 
-- **最新版本**: `v2.14.1` (2026-09-17)
-- **最近提交**: 2026-12-04
+- **最新版本**: `v2.15.0` (2026-12-06)
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 16,043 · **Fork**: 2,222 · **开放 issue**: 3,264 · **贡献者**: 648
+- **Star**: 16,056 · **Fork**: 2,229 · **开放 issue**: 3,266 · **贡献者**: 649
 
 ## 累计统计
 
-- **发布数**: 55 · **已合并 PR**: 2182 · **开放 PR**: 97 · **已关闭 issue**: 2664 · **开放 issue**: 600 · **提交数**: 15777
+- **发布数**: 56 · **已合并 PR**: 2186 · **开放 PR**: 102 · **已关闭 issue**: 2666 · **开放 issue**: 600 · **提交数**: 15791
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 17 | 31 | 6 | 11 | 85 |
-| last60d | 2026-10-07 | 0 | 44 | 53 | 8 | 15 | 218 |
-| 90d | 2026-09-07 | 2 | 77 | 59 | 20 | 22 | 378 |
-| last180d | 2026-06-09 | 5 | 206 | 75 | 59 | 46 | 1013 |
-| 360d | 2025-12-11 | 14 | 424 | 86 | 171 | 85 | 2340 |
-| last720d | 2024-12-16 | 19 | 604 | 96 | 287 | 157 | 3631 |
+| 30d | 2026-11-08 | 1 | 16 | 38 | 6 | 11 | 93 |
+| last60d | 2026-10-09 | 1 | 48 | 58 | 9 | 16 | 232 |
+| 90d | 2026-09-09 | 2 | 78 | 64 | 21 | 23 | 392 |
+| last180d | 2026-06-11 | 6 | 207 | 80 | 59 | 47 | 1027 |
+| 360d | 2025-12-13 | 15 | 428 | 91 | 172 | 85 | 2354 |
+| last720d | 2024-12-18 | 20 | 607 | 101 | 287 | 158 | 3645 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [beets-2.14.1-py3-none-any.whl](https://github.com/beetbox/beets/releases/download/v2.14.1/beets-2.14.1-py3-none-any.whl) | 635.7 KiB | `other` |
-| [beets-2.14.1.tar.gz](https://github.com/beetbox/beets/releases/download/v2.14.1/beets-2.14.1.tar.gz) | 2.4 MiB | `native/unknown` |
+| [beets-2.15.0-py3-none-any.whl](https://github.com/beetbox/beets/releases/download/v2.15.0/beets-2.15.0-py3-none-any.whl) | 643.6 KiB | `other` |
+| [beets-2.15.0.tar.gz](https://github.com/beetbox/beets/releases/download/v2.15.0/beets-2.15.0.tar.gz) | 2.4 MiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -71,4 +81,4 @@ beets 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:21:22Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:04:08Z._
