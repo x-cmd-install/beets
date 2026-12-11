@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,069 · **Forks**: 2,230 · **Open issues**: 3,266 · **Contributors**: 649
+- **Stars**: 16,073 · **Forks**: 2,232 · **Open issues**: 3,266 · **Contributors**: 649
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 14 | 35 | 4 | 11 | 93 |
-| last60d | 2026-10-11 | 1 | 45 | 56 | 9 | 16 | 232 |
-| 90d | 2026-09-11 | 2 | 75 | 60 | 21 | 22 | 392 |
-| last180d | 2026-06-13 | 6 | 202 | 78 | 59 | 46 | 1027 |
-| 360d | 2025-12-15 | 15 | 428 | 89 | 172 | 84 | 2354 |
-| last720d | 2024-12-20 | 20 | 607 | 99 | 287 | 158 | 3643 |
+| 30d | 2026-11-11 | 1 | 13 | 35 | 4 | 11 | 93 |
+| last60d | 2026-10-12 | 1 | 43 | 56 | 9 | 16 | 232 |
+| 90d | 2026-09-12 | 2 | 72 | 60 | 21 | 22 | 392 |
+| last180d | 2026-06-14 | 6 | 197 | 78 | 58 | 46 | 1027 |
+| 360d | 2025-12-16 | 15 | 428 | 89 | 171 | 83 | 2354 |
+| last720d | 2024-12-21 | 20 | 607 | 99 | 287 | 158 | 3642 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for beets lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:19:41Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:01:10Z._
