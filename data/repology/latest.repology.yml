@@ -1,3 +1,67 @@
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: beets
+  binnames:
+    - beets
+    - beets-doc
+  visiblename: beets
+  version: 2.2.0
+  origversion: 2.2.0-3+deb13u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - rak@debian.org
+    - stefanor@debian.org
+  categories:
+    - sound
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: beets
+  binnames:
+    - beets
+    - beets-doc
+  visiblename: beets
+  version: 1.6.0
+  origversion: 1.6.0-4+deb12u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - rak@debian.org
+    - stefanor@debian.org
+  categories:
+    - sound
+- repo: raspbian_stable
+  subrepo: main
+  srcname: beets
+  binnames:
+    - beets
+    - beets-doc
+  visiblename: beets
+  version: 2.2.0
+  origversion: 2.2.0-3+deb13u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - rak@debian.org
+    - stefanor@debian.org
+  categories:
+    - sound
+- repo: raspbian_testing
+  subrepo: main
+  srcname: beets
+  binnames:
+    - beets
+    - beets-doc
+  visiblename: beets
+  version: 2.14.1
+  origversion: 2.14.1-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - plenae@disroot.org
+    - rak@debian.org
+  categories:
+    - sound
 - repo: alpine_3_18
   subrepo: community
   srcname: beets
@@ -22,6 +86,20 @@
   summary: Music library manager and MusicBrainz tagger (documentation)
   maintainers:
     - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: beets-minimal
+  visiblename: beets
+  version: 2.5.1
+  origversion: null
+  status: outdated
+  summary: Music tagger and library organizer
+  maintainers:
+    - chmont@protonmail.com
+    - me@doronbehar.com
+    - meurerbernardo@gmail.com
+    - pjones@devalot.com
   licenses:
     - MIT
 - repo: alpine_3_18
@@ -115,23 +193,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: debian_11
-  subrepo: bullseye-security/main
-  srcname: beets
-  binnames:
-    - beets
-    - beets-doc
-  visiblename: beets
-  version: 1.4.9
-  origversion: 1.4.9-7+deb11u1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - plenae@disroot.org
-    - rak@debian.org
-    - stefanor@debian.org
-  categories:
-    - sound
 - repo: alpine_3_20
   subrepo: community
   srcname: beets
@@ -590,6 +651,23 @@
     - stefanor@debian.org
   categories:
     - sound
+- repo: debian_11
+  subrepo: bullseye-security/main
+  srcname: beets
+  binnames:
+    - beets
+    - beets-doc
+  visiblename: beets
+  version: 1.4.9
+  origversion: 1.4.9-7+deb11u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - plenae@disroot.org
+    - rak@debian.org
+    - stefanor@debian.org
+  categories:
+    - sound
 - repo: debian_12
   subrepo: bookworm/main
   srcname: beets
@@ -608,6 +686,22 @@
     - sound
 - repo: debian_13
   subrepo: trixie/main
+  srcname: beets
+  binnames:
+    - beets
+    - beets-doc
+  visiblename: beets
+  version: 2.2.0
+  origversion: 2.2.0-3+deb13u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - rak@debian.org
+    - stefanor@debian.org
+  categories:
+    - sound
+- repo: parrot
+  subrepo: parrot/main
   srcname: beets
   binnames:
     - beets
@@ -692,7 +786,19 @@
   visiblename: media/beets
   version: 2.14.1
   origversion: null
-  status: outdated
+  status: legacy
+  summary: The music geek's media organizer
+  maintainers:
+    - fallback-mnt-exherbo@repology
+  categories:
+    - media
+- repo: exherbo
+  subrepo: somasis
+  srcname: media/beets
+  visiblename: media/beets
+  version: 2.15.0
+  origversion: null
+  status: newest
   summary: The music geek's media organizer
   maintainers:
     - fallback-mnt-exherbo@repology
@@ -759,6 +865,21 @@
   categories:
     - Unspecified
 - repo: fedora_42
+  subrepo: updates
+  srcname: beets
+  binnames:
+    - beets
+    - beets-doc
+  visiblename: beets
+  version: 2.5.1
+  origversion: 2.5.1-1.fc42
+  status: outdated
+  summary: Music library manager and MusicBrainz tagger
+  licenses:
+    - MIT and ISC
+  categories:
+    - Unspecified
+- repo: fedora_42
   subrepo: release
   srcname: beets
   binnames:
@@ -774,16 +895,16 @@
     - MIT and ISC
   categories:
     - Unspecified
-- repo: fedora_42
-  subrepo: updates
+- repo: fedora_43
+  subrepo: release
   srcname: beets
   binnames:
     - beets
     - beets-doc
   visiblename: beets
-  version: 2.5.1
-  origversion: 2.5.1-1.fc42
-  status: outdated
+  version: 2.4.0
+  origversion: 2.4.0-2.fc43
+  status: legacy
   summary: Music library manager and MusicBrainz tagger
   licenses:
     - MIT and ISC
@@ -799,21 +920,6 @@
   version: 2.6.1
   origversion: 2.6.1-1.fc43
   status: outdated
-  summary: Music library manager and MusicBrainz tagger
-  licenses:
-    - MIT and ISC
-  categories:
-    - Unspecified
-- repo: fedora_43
-  subrepo: release
-  srcname: beets
-  binnames:
-    - beets
-    - beets-doc
-  visiblename: beets
-  version: 2.4.0
-  origversion: 2.4.0-2.fc43
-  status: legacy
   summary: Music library manager and MusicBrainz tagger
   licenses:
     - MIT and ISC
@@ -990,6 +1096,22 @@
     - MIT
   categories:
     - media-sound
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: beets
+  binnames:
+    - beets
+    - beets-doc
+  visiblename: beets
+  version: 2.2.0
+  origversion: 2.2.0-3+deb13u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - rak@debian.org
+    - stefanor@debian.org
+  categories:
+    - sound
 - repo: gentoo
   srcname: media-sound/beets
   visiblename: media-sound/beets
@@ -1114,21 +1236,6 @@
     - MIT
   categories:
     - media-sound
-- repo: nix_stable_25_05
-  srcname: beets-unstable
-  visiblename: beets
-  version: 2.3.1
-  origversion: null
-  status: outdated
-  summary: Music tagger and library organizer
-  maintainers:
-    - aszlig@nix.build
-    - me@doronbehar.com
-    - meurerbernardo@gmail.com
-    - chris@cdom.io
-    - pjones@devalot.com
-  licenses:
-    - MIT
 - repo: liguros_develop
   srcname: media-sound/beets
   visiblename: media-sound/beets
@@ -1144,6 +1251,22 @@
     - MIT
   categories:
     - media-sound
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: beets
+  binnames:
+    - beets
+    - beets-doc
+  visiblename: beets
+  version: 1.4.9
+  origversion: 1.4.9-7
+  status: outdated
+  maintainers:
+    - python-apps-team@lists.alioth.debian.org
+    - rak@debian.org
+    - stefanor@debian.org
+  categories:
+    - sound
 - repo: liguros_develop
   srcname: media-sound/beets
   visiblename: media-sound/beets
@@ -1323,22 +1446,23 @@
     - pjones@devalot.com
   licenses:
     - MIT
-- repo: nix_stable_25_11
-  srcname: beets
+- repo: nix_stable_25_05
+  srcname: beets-unstable
   visiblename: beets
-  version: 2.5.1
+  version: 2.3.1
   origversion: null
   status: outdated
   summary: Music tagger and library organizer
   maintainers:
-    - chmont@protonmail.com
+    - aszlig@nix.build
     - me@doronbehar.com
     - meurerbernardo@gmail.com
+    - chris@cdom.io
     - pjones@devalot.com
   licenses:
     - MIT
 - repo: nix_stable_25_11
-  srcname: beets-minimal
+  srcname: beets
   visiblename: beets
   version: 2.5.1
   origversion: null
@@ -1505,22 +1629,6 @@
   categories:
     - Productivity/Multimedia/Sound/Players
 - repo: pardus_21
-  subrepo: main
-  srcname: beets
-  binnames:
-    - beets
-    - beets-doc
-  visiblename: beets
-  version: 1.4.9
-  origversion: 1.4.9-7
-  status: outdated
-  maintainers:
-    - python-apps-team@lists.alioth.debian.org
-    - rak@debian.org
-    - stefanor@debian.org
-  categories:
-    - sound
-- repo: pardus_21
   subrepo: updates/main
   srcname: beets
   binnames:
@@ -1537,40 +1645,8 @@
     - stefanor@debian.org
   categories:
     - sound
-- repo: parrot
-  subrepo: parrot/main
-  srcname: beets
-  binnames:
-    - beets
-    - beets-doc
-  visiblename: beets
-  version: 2.2.0
-  origversion: 2.2.0-3+deb13u1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - rak@debian.org
-    - stefanor@debian.org
-  categories:
-    - sound
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: beets
-  binnames:
-    - beets
-    - beets-doc
-  visiblename: beets
-  version: 2.2.0
-  origversion: 2.2.0-3+deb13u1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - rak@debian.org
-    - stefanor@debian.org
-  categories:
-    - sound
-- repo: pureos_byzantium
-  subrepo: byzantium/main
+- repo: pardus_21
+  subrepo: main
   srcname: beets
   binnames:
     - beets
@@ -1583,70 +1659,6 @@
     - python-apps-team@lists.alioth.debian.org
     - rak@debian.org
     - stefanor@debian.org
-  categories:
-    - sound
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: beets
-  binnames:
-    - beets
-    - beets-doc
-  visiblename: beets
-  version: 2.2.0
-  origversion: 2.2.0-3+deb13u1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - rak@debian.org
-    - stefanor@debian.org
-  categories:
-    - sound
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: beets
-  binnames:
-    - beets
-    - beets-doc
-  visiblename: beets
-  version: 1.6.0
-  origversion: 1.6.0-4+deb12u1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - rak@debian.org
-    - stefanor@debian.org
-  categories:
-    - sound
-- repo: raspbian_stable
-  subrepo: main
-  srcname: beets
-  binnames:
-    - beets
-    - beets-doc
-  visiblename: beets
-  version: 2.2.0
-  origversion: 2.2.0-3+deb13u1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - rak@debian.org
-    - stefanor@debian.org
-  categories:
-    - sound
-- repo: raspbian_testing
-  subrepo: main
-  srcname: beets
-  binnames:
-    - beets
-    - beets-doc
-  visiblename: beets
-  version: 2.14.1
-  origversion: 2.14.1-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - plenae@disroot.org
-    - rak@debian.org
   categories:
     - sound
 - repo: slackbuilds
@@ -1893,9 +1905,9 @@
   srcname: beets
   binname: beets
   visiblename: beets
-  version: 2.14.1
-  origversion: 2.14.1_1
-  status: outdated
+  version: 2.15.0
+  origversion: 2.15.0_1
+  status: newest
   summary: Media library management system for obsessive-compulsive music geeks
   maintainers:
     - joel@beckmeyer.us
