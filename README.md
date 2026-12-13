@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,075 · **Forks**: 2,233 · **Open issues**: 3,266 · **Contributors**: 650
+- **Stars**: 16,077 · **Forks**: 2,236 · **Open issues**: 3,267 · **Contributors**: 650
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 2189 · **Open PRs**: 97 · **Closed issues**: 2669 · **Open issues**: 597 · **Commits**: 15806
+- **Releases**: 56 · **Merged PRs**: 2189 · **Open PRs**: 99 · **Closed issues**: 2671 · **Open issues**: 596 · **Commits**: 15806
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 13 | 33 | 3 | 11 | 101 |
-| last60d | 2026-10-13 | 1 | 45 | 52 | 9 | 15 | 245 |
-| 90d | 2026-09-13 | 2 | 73 | 58 | 20 | 22 | 405 |
-| last180d | 2026-06-15 | 6 | 199 | 75 | 59 | 45 | 1042 |
-| 360d | 2025-12-17 | 15 | 429 | 86 | 173 | 80 | 2369 |
-| last720d | 2024-12-22 | 20 | 610 | 96 | 290 | 155 | 3657 |
+| 30d | 2026-11-13 | 1 | 12 | 34 | 3 | 12 | 47 |
+| last60d | 2026-10-14 | 1 | 45 | 54 | 9 | 16 | 233 |
+| 90d | 2026-09-14 | 2 | 73 | 60 | 20 | 23 | 378 |
+| last180d | 2026-06-16 | 6 | 198 | 77 | 59 | 46 | 970 |
+| 360d | 2025-12-18 | 15 | 429 | 88 | 173 | 79 | 2325 |
+| last720d | 2024-12-23 | 20 | 610 | 98 | 290 | 156 | 3657 |
 
 ## Release assets
 
@@ -74,7 +74,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **135** distros on [repology.org](https://repology.org/project/beets). **8** are ✅ on the latest upstream release, **106** are ⚠️ on an older version.
+Reported by **136** distros on [repology.org](https://repology.org/project/beets). **10** are ✅ on the latest upstream release, **104** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -87,7 +87,7 @@ Reported by **135** distros on [repology.org](https://repology.org/project/beets
 | Homebrew | `2.15.0` | ✅ latest |
 | Fedora rawhide | `2.15.0` | ✅ latest |
 | Nix unstable | `2.15.0` | ✅ latest |
-| Void | `2.14.1` | ⚠️ outdated |
+| Void | `2.15.0` | ✅ latest |
 | Alpine edge | `2.14.0` | ⚠️ outdated |
 | openSUSE Tumbleweed | `2.14.1` | ⚠️ outdated |
 
@@ -100,4 +100,4 @@ Install metadata for beets lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:16:32Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:14:39Z._
