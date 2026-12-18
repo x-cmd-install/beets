@@ -48,22 +48,22 @@ x install beets
 
 ## 流行度
 
-- **Star**: 16,088 · **Fork**: 2,241 · **开放 issue**: 3,268 · **贡献者**: 655
+- **Star**: 16,090 · **Fork**: 2,244 · **开放 issue**: 3,268 · **贡献者**: 655
 
 ## 累计统计
 
-- **发布数**: 56 · **已合并 PR**: 2196 · **开放 PR**: 100 · **已关闭 issue**: 2677 · **开放 issue**: 591 · **提交数**: 15834
+- **发布数**: 56 · **已合并 PR**: 2196 · **开放 PR**: 102 · **已关闭 issue**: 2677 · **开放 issue**: 591 · **提交数**: 15834
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 15 | 34 | 4 | 10 | 78 |
-| last60d | 2026-10-18 | 1 | 50 | 55 | 11 | 14 | 264 |
-| 90d | 2026-09-18 | 1 | 76 | 61 | 19 | 18 | 409 |
-| last180d | 2026-06-20 | 6 | 199 | 78 | 60 | 42 | 1001 |
-| 360d | 2025-12-22 | 15 | 436 | 89 | 175 | 75 | 2356 |
-| last720d | 2024-12-27 | 20 | 613 | 99 | 292 | 153 | 3684 |
+| 30d | 2026-11-18 | 1 | 14 | 36 | 4 | 9 | 78 |
+| last60d | 2026-10-19 | 1 | 50 | 57 | 11 | 14 | 264 |
+| 90d | 2026-09-19 | 1 | 74 | 63 | 18 | 17 | 409 |
+| last180d | 2026-06-21 | 6 | 197 | 80 | 59 | 42 | 1001 |
+| 360d | 2025-12-23 | 15 | 434 | 91 | 174 | 75 | 2356 |
+| last720d | 2024-12-28 | 20 | 613 | 101 | 291 | 153 | 3680 |
 
 ## Release 资产
 
@@ -71,6 +71,25 @@ x install beets
 |------|-----:|----------|
 | [beets-2.15.0-py3-none-any.whl](https://github.com/beetbox/beets/releases/download/v2.15.0/beets-2.15.0-py3-none-any.whl) | 643.6 KiB | `other` |
 | [beets-2.15.0.tar.gz](https://github.com/beetbox/beets/releases/download/v2.15.0/beets-2.15.0.tar.gz) | 2.4 MiB | `native/unknown` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/beets) 上共有 **136** 个发行版报告此项目。**15** 个 ✅ 已是最新上游版本，**98** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.14.1` | ⚠️ outdated |
+| Debian 14 | `2.14.1` | ⚠️ outdated |
+| Debian 13 | `2.2.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.5.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.6.0` | ⚠️ outdated |
+| Arch | `2.15.0` | ✅ latest |
+| Homebrew | `2.15.0` | ✅ latest |
+| Fedora rawhide | `2.15.0` | ✅ latest |
+| Nix unstable | `2.15.0` | ✅ latest |
+| Void | `2.15.0` | ✅ latest |
+| Alpine edge | `2.14.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.14.1` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -81,4 +100,4 @@ beets 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T07:16:06Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:06:46Z._
