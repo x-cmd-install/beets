@@ -14,12 +14,12 @@ x install beets
 
 ## Code insight
 
-Total: **106,838** lines of code across **449** files in the top 5 languages.
+Total: **106,862** lines of code across **449** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 71,681 | 3,758 | 14,268 | 306 |
-| ReStructuredText | 16,885 | 0 | 4,959 | 125 |
+| Python | 71,702 | 3,758 | 14,274 | 306 |
+| ReStructuredText | 16,888 | 0 | 4,959 | 125 |
 | JavaScript | 8,147 | 1,766 | 1,831 | 4 |
 | Json | 7,825 | 0 | 0 | 10 |
 | Yaml | 1,049 | 25 | 27 | 4 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.15.0` (2026-12-06)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-20
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 16,095 · **Forks**: 2,243 · **Open issues**: 3,268 · **Contributors**: 655
+- **Stars**: 16,096 · **Forks**: 2,245 · **Open issues**: 3,269 · **Contributors**: 655
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 2196 · **Open PRs**: 102 · **Closed issues**: 2677 · **Open issues**: 591 · **Commits**: 15834
+- **Releases**: 56 · **Merged PRs**: 2197 · **Open PRs**: 102 · **Closed issues**: 2678 · **Open issues**: 591 · **Commits**: 15842
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 14 | 35 | 4 | 8 | 58 |
-| last60d | 2026-10-21 | 1 | 48 | 56 | 11 | 14 | 240 |
-| 90d | 2026-09-21 | 1 | 74 | 62 | 17 | 17 | 372 |
-| last180d | 2026-06-23 | 5 | 195 | 80 | 59 | 42 | 919 |
-| 360d | 2025-12-25 | 15 | 432 | 91 | 172 | 74 | 2313 |
-| last720d | 2024-12-30 | 20 | 611 | 101 | 289 | 153 | 3657 |
+| 30d | 2026-11-21 | 1 | 14 | 34 | 4 | 9 | 66 |
+| last60d | 2026-10-22 | 1 | 48 | 56 | 11 | 15 | 248 |
+| 90d | 2026-09-22 | 1 | 75 | 61 | 17 | 18 | 380 |
+| last180d | 2026-06-24 | 5 | 190 | 79 | 59 | 42 | 927 |
+| 360d | 2025-12-26 | 15 | 432 | 91 | 173 | 74 | 2321 |
+| last720d | 2024-12-31 | 20 | 612 | 101 | 290 | 153 | 3665 |
 
 ## Release assets
 
@@ -71,6 +71,25 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [beets-2.15.0-py3-none-any.whl](https://github.com/beetbox/beets/releases/download/v2.15.0/beets-2.15.0-py3-none-any.whl) | 643.6 KiB | `other` |
 | [beets-2.15.0.tar.gz](https://github.com/beetbox/beets/releases/download/v2.15.0/beets-2.15.0.tar.gz) | 2.4 MiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **137** distros on [repology.org](https://repology.org/project/beets). **17** are ✅ on the latest upstream release, **96** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.14.1` | ⚠️ outdated |
+| Debian 14 | `2.14.1` | ⚠️ outdated |
+| Debian 13 | `2.2.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.5.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.6.0` | ⚠️ outdated |
+| Arch | `2.15.0` | ✅ latest |
+| Homebrew | `2.15.0` | ✅ latest |
+| Fedora rawhide | `2.15.0` | ✅ latest |
+| Nix unstable | `2.15.0` | ✅ latest |
+| Void | `2.15.0` | ✅ latest |
+| Alpine edge | `2.14.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.14.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -81,4 +100,4 @@ Install metadata for beets lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:51:40Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:20:36Z._
