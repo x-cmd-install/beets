@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,096 · **Forks**: 2,245 · **Open issues**: 3,269 · **Contributors**: 655
+- **Stars**: 16,098 · **Forks**: 2,248 · **Open issues**: 3,269 · **Contributors**: 655
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 2197 · **Open PRs**: 102 · **Closed issues**: 2678 · **Open issues**: 591 · **Commits**: 15842
+- **Releases**: 56 · **Merged PRs**: 2197 · **Open PRs**: 103 · **Closed issues**: 2678 · **Open issues**: 591 · **Commits**: 15842
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 14 | 34 | 4 | 9 | 66 |
-| last60d | 2026-10-22 | 1 | 48 | 56 | 11 | 15 | 248 |
-| 90d | 2026-09-22 | 1 | 75 | 61 | 17 | 18 | 380 |
-| last180d | 2026-06-24 | 5 | 190 | 79 | 59 | 42 | 927 |
-| 360d | 2025-12-26 | 15 | 432 | 91 | 173 | 74 | 2321 |
-| last720d | 2024-12-31 | 20 | 612 | 101 | 290 | 153 | 3665 |
+| 30d | 2026-11-22 | 1 | 14 | 35 | 4 | 9 | 66 |
+| last60d | 2026-10-23 | 1 | 48 | 57 | 11 | 15 | 248 |
+| 90d | 2026-09-23 | 1 | 75 | 62 | 17 | 18 | 380 |
+| last180d | 2026-06-25 | 5 | 189 | 79 | 59 | 42 | 927 |
+| 360d | 2025-12-27 | 15 | 432 | 92 | 170 | 74 | 2321 |
+| last720d | 2025-01-01 | 20 | 612 | 102 | 289 | 153 | 3657 |
 
 ## Release assets
 
@@ -74,7 +74,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **137** distros on [repology.org](https://repology.org/project/beets). **17** are ✅ on the latest upstream release, **96** are ⚠️ on an older version.
+Reported by **138** distros on [repology.org](https://repology.org/project/beets). **22** are ✅ on the latest upstream release, **91** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -100,4 +100,4 @@ Install metadata for beets lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:20:36Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:35:04Z._
