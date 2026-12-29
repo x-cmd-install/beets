@@ -14,12 +14,12 @@ x install beets
 
 ## Code insight
 
-Total: **106,936** lines of code across **449** files in the top 5 languages.
+Total: **106,949** lines of code across **449** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 71,708 | 3,758 | 14,276 | 306 |
-| ReStructuredText | 16,892 | 0 | 4,959 | 125 |
+| Python | 71,718 | 3,758 | 14,278 | 306 |
+| ReStructuredText | 16,895 | 0 | 4,959 | 125 |
 | JavaScript | 8,170 | 1,767 | 1,832 | 4 |
 | Json | 7,825 | 0 | 0 | 10 |
 | Yaml | 1,049 | 25 | 27 | 4 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.15.0` (2026-12-06)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-28
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 16,133 · **Forks**: 2,256 · **Open issues**: 3,271 · **Contributors**: 656
+- **Stars**: 16,142 · **Forks**: 2,258 · **Open issues**: 3,271 · **Contributors**: 657
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 2200 · **Open PRs**: 109 · **Closed issues**: 2679 · **Open issues**: 592 · **Commits**: 15851
+- **Releases**: 56 · **Merged PRs**: 2201 · **Open PRs**: 109 · **Closed issues**: 2680 · **Open issues**: 591 · **Commits**: 15856
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 10 | 35 | 4 | 10 | 58 |
-| last60d | 2026-10-29 | 1 | 43 | 60 | 11 | 14 | 193 |
-| 90d | 2026-09-29 | 1 | 75 | 68 | 17 | 19 | 350 |
-| last180d | 2026-07-01 | 5 | 185 | 83 | 53 | 39 | 882 |
-| 360d | 2026-01-02 | 15 | 431 | 97 | 166 | 75 | 2308 |
-| last720d | 2025-01-07 | 20 | 614 | 108 | 288 | 154 | 3662 |
+| 30d | 2026-11-29 | 1 | 11 | 34 | 3 | 9 | 60 |
+| last60d | 2026-10-30 | 1 | 43 | 60 | 11 | 14 | 198 |
+| 90d | 2026-09-30 | 1 | 73 | 68 | 17 | 18 | 355 |
+| last180d | 2026-07-02 | 5 | 184 | 83 | 53 | 39 | 887 |
+| 360d | 2026-01-03 | 15 | 432 | 97 | 165 | 75 | 2313 |
+| last720d | 2025-01-08 | 20 | 615 | 108 | 288 | 153 | 3662 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for beets lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:04:11Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:57:21Z._
