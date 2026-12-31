@@ -1,17 +1,42 @@
-- repo: nix_stable_24_05
+- repo: raspbian_testing
+  subrepo: main
   srcname: beets
+  binnames:
+    - beets
+    - beets-doc
   visiblename: beets
-  version: 1.6.0
+  version: 2.14.1
+  origversion: 2.14.1-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - plenae@disroot.org
+    - rak@debian.org
+  categories:
+    - sound
+- repo: vaur
+  srcname: beets-git
+  binname: beets-git
+  visiblename: beets-git
+  version: 2.14.1.r126.g18967aad9
+  origversion: 2.14.1.r126.g18967aad9-1
+  status: rolling
+  summary: Flexible music library manager and tagger - git version
+  maintainers:
+    - alex19ep@aur
+    - schan@aur
+  licenses:
+    - MIT
+- repo: slackbuilds
+  srcname: multimedia/beets
+  visiblename: multimedia/beets
+  version: 2.5.1
   origversion: null
   status: outdated
-  summary: Music tagger and library organizer
   maintainers:
-    - aszlig@nix.build
-    - me@doronbehar.com
-    - meurerbernardo@gmail.com
-    - pjones@devalot.com
-  licenses:
-    - MIT
+    - fourtysixandtwo@sliderr.net
+  categories:
+    - multimedia
 - repo: alpine_3_18
   subrepo: community
   srcname: beets
@@ -101,6 +126,17 @@
   summary: Precompiled Python bytecode for beets
   maintainers:
     - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: beets
+  binname: beets-man
+  visiblename: beets-man
+  version: 2.15.0
+  origversion: 2.15.0-r0
+  status: newest
+  summary: CLI media library management (manual pages)
   licenses:
     - MIT
 - repo: alpine_3_19
@@ -434,7 +470,7 @@
   binname: beets
   visiblename: beets
   version: 2.14.0
-  origversion: 2.14.0-r1
+  origversion: 2.14.0-r2
   status: outdated
   summary: Music library manager and MusicBrainz tagger
   maintainers:
@@ -447,7 +483,7 @@
   binname: beets-doc
   visiblename: beets-doc
   version: 2.14.0
-  origversion: 2.14.0-r1
+  origversion: 2.14.0-r2
   status: outdated
   summary: Music library manager and MusicBrainz tagger (documentation)
   maintainers:
@@ -460,7 +496,7 @@
   binname: beets-pyc
   visiblename: beets-pyc
   version: 2.14.0
-  origversion: 2.14.0-r1
+  origversion: 2.14.0-r2
   status: outdated
   summary: Precompiled Python bytecode for beets
   maintainers:
@@ -473,7 +509,7 @@
   binname: beets-zsh-completion
   visiblename: beets-zsh-completion
   version: 2.14.0
-  origversion: 2.14.0-r1
+  origversion: 2.14.0-r2
   status: outdated
   summary: Zsh completions for beets
   maintainers:
@@ -540,17 +576,6 @@
   origversion: 2.15.0-r0
   status: newest
   summary: CLI media library management (documentation)
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: beets
-  binname: beets-man
-  visiblename: beets-man
-  version: 2.15.0
-  origversion: 2.15.0-r0
-  status: newest
-  summary: CLI media library management (manual pages)
   licenses:
     - MIT
 - repo: chimera
@@ -753,6 +778,22 @@
   categories:
     - Unspecified
 - repo: fedora_41
+  subrepo: updates
+  srcname: beets
+  binnames:
+    - beets
+    - beets-plugins
+    - beets-doc
+  visiblename: beets
+  version: 2.0.0
+  origversion: 2.0.0-1.fc41
+  status: outdated
+  summary: Music library manager and MusicBrainz tagger
+  licenses:
+    - MIT and ISC
+  categories:
+    - Unspecified
+- repo: fedora_41
   subrepo: release
   srcname: beets
   binnames:
@@ -768,16 +809,15 @@
     - MIT and ISC
   categories:
     - Unspecified
-- repo: fedora_41
+- repo: fedora_42
   subrepo: updates
   srcname: beets
   binnames:
     - beets
-    - beets-plugins
     - beets-doc
   visiblename: beets
-  version: 2.0.0
-  origversion: 2.0.0-1.fc41
+  version: 2.5.1
+  origversion: 2.5.1-1.fc42
   status: outdated
   summary: Music library manager and MusicBrainz tagger
   licenses:
@@ -800,15 +840,15 @@
     - MIT and ISC
   categories:
     - Unspecified
-- repo: fedora_42
+- repo: fedora_43
   subrepo: updates
   srcname: beets
   binnames:
     - beets
     - beets-doc
   visiblename: beets
-  version: 2.5.1
-  origversion: 2.5.1-1.fc42
+  version: 2.6.1
+  origversion: 2.6.1-1.fc43
   status: outdated
   summary: Music library manager and MusicBrainz tagger
   licenses:
@@ -825,21 +865,6 @@
   version: 2.4.0
   origversion: 2.4.0-2.fc43
   status: legacy
-  summary: Music library manager and MusicBrainz tagger
-  licenses:
-    - MIT and ISC
-  categories:
-    - Unspecified
-- repo: fedora_43
-  subrepo: updates
-  srcname: beets
-  binnames:
-    - beets
-    - beets-doc
-  visiblename: beets
-  version: 2.6.1
-  origversion: 2.6.1-1.fc43
-  status: outdated
   summary: Music library manager and MusicBrainz tagger
   licenses:
     - MIT and ISC
@@ -889,34 +914,6 @@
   categories:
     - Unspecified
 - repo: fedora_45
-  subrepo: release
-  srcname: beets
-  binnames:
-    - beets
-    - beets+aura
-    - beets+beatport
-    - beets+embedart
-    - beets+fetchart
-    - beets+lastgenre
-    - beets+lastimport
-    - beets+lyrics
-    - beets+metasync
-    - beets+mpdstats
-    - beets+reflink
-    - beets+scrub
-    - beets+tidal
-    - beets+thumbnails
-    - beets+web
-  visiblename: beets
-  version: 2.14.1
-  origversion: 2.14.1-1.fc45
-  status: legacy
-  summary: Music library manager and MusicBrainz tagger
-  licenses:
-    - MIT and ISC
-  categories:
-    - Unspecified
-- repo: fedora_45
   subrepo: updates
   srcname: beets
   binnames:
@@ -939,6 +936,34 @@
   version: 2.15.0
   origversion: 2.15.0-1.fc45
   status: newest
+  summary: Music library manager and MusicBrainz tagger
+  licenses:
+    - MIT and ISC
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: release
+  srcname: beets
+  binnames:
+    - beets
+    - beets+aura
+    - beets+beatport
+    - beets+embedart
+    - beets+fetchart
+    - beets+lastgenre
+    - beets+lastimport
+    - beets+lyrics
+    - beets+metasync
+    - beets+mpdstats
+    - beets+reflink
+    - beets+scrub
+    - beets+tidal
+    - beets+thumbnails
+    - beets+web
+  visiblename: beets
+  version: 2.14.1
+  origversion: 2.14.1-1.fc45
+  status: legacy
   summary: Music library manager and MusicBrainz tagger
   licenses:
     - MIT and ISC
@@ -1044,6 +1069,20 @@
     - MIT
   categories:
     - media-sound
+- repo: nix_stable_24_05
+  srcname: beets
+  visiblename: beets
+  version: 1.6.0
+  origversion: null
+  status: outdated
+  summary: Music tagger and library organizer
+  maintainers:
+    - aszlig@nix.build
+    - me@doronbehar.com
+    - meurerbernardo@gmail.com
+    - pjones@devalot.com
+  licenses:
+    - MIT
 - repo: gentoo
   srcname: media-sound/beets
   visiblename: media-sound/beets
@@ -1154,20 +1193,6 @@
     - MIT
   categories:
     - media-sound
-- repo: nix_stable_24_05
-  srcname: beets-unstable
-  visiblename: beets-unstable
-  version: "2024-03-16"
-  origversion: null
-  status: untrusted
-  summary: Music tagger and library organizer
-  maintainers:
-    - aszlig@nix.build
-    - me@doronbehar.com
-    - meurerbernardo@gmail.com
-    - pjones@devalot.com
-  licenses:
-    - MIT
 - repo: liguros_stable
   srcname: media-sound/beets
   visiblename: media-sound/beets
@@ -1333,6 +1358,20 @@
   summary: Flexible music library manager and tagger
   licenses:
     - MIT
+- repo: nix_stable_24_05
+  srcname: beets-unstable
+  visiblename: beets-unstable
+  version: "2024-03-16"
+  origversion: null
+  status: untrusted
+  summary: Music tagger and library organizer
+  maintainers:
+    - aszlig@nix.build
+    - me@doronbehar.com
+    - meurerbernardo@gmail.com
+    - pjones@devalot.com
+  licenses:
+    - MIT
 - repo: nix_stable_24_11
   srcname: beets
   visiblename: beets
@@ -1451,6 +1490,22 @@
     - staticdev-support@proton.me
   licenses:
     - MIT
+- repo: raspbian_stable
+  subrepo: main
+  srcname: beets
+  binnames:
+    - beets
+    - beets-doc
+  visiblename: beets
+  version: 2.2.0
+  origversion: 2.2.0-3+deb13u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - rak@debian.org
+    - stefanor@debian.org
+  categories:
+    - sound
 - repo: nix_stable_26_11
   srcname: beets
   visiblename: beets
@@ -1608,7 +1663,7 @@
   categories:
     - sound
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: beets
   binnames:
     - beets
@@ -1624,7 +1679,7 @@
   categories:
     - sound
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: beets
   binnames:
     - beets
@@ -1687,55 +1742,13 @@
     - stefanor@debian.org
   categories:
     - sound
-- repo: raspbian_stable
-  subrepo: main
-  srcname: beets
-  binnames:
-    - beets
-    - beets-doc
-  visiblename: beets
-  version: 2.2.0
-  origversion: 2.2.0-3+deb13u1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - rak@debian.org
-    - stefanor@debian.org
-  categories:
-    - sound
-- repo: raspbian_testing
-  subrepo: main
-  srcname: beets
-  binnames:
-    - beets
-    - beets-doc
-  visiblename: beets
-  version: 2.14.1
-  origversion: 2.14.1-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - plenae@disroot.org
-    - rak@debian.org
-  categories:
-    - sound
-- repo: slackbuilds
-  srcname: multimedia/beets
-  visiblename: multimedia/beets
-  version: 2.5.1
-  origversion: null
-  status: outdated
-  maintainers:
-    - fourtysixandtwo@sliderr.net
-  categories:
-    - multimedia
 - repo: solus
   srcname: beets
   binname: beets
   visiblename: beets
-  version: 2.14.1
+  version: 2.15.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Beets is the media library management system for obsessive-compulsive music geeks
   maintainers:
     - clint@eschberger.info
@@ -1955,12 +1968,3 @@
     - joel@beckmeyer.us
   licenses:
     - MIT
-- repo: wikidata
-  srcname: Q18086580
-  visiblename: Beets
-  version: 2.15.0
-  origversion: null
-  status: newest
-  summary: tag editor and media library manager
-  licenses:
-    - MIT License
