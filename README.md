@@ -26,7 +26,7 @@ Total: **106,974** lines of code across **449** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.1 / 10**
+Overall score: **6 / 10**
 
 Lowest-scoring checks:
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,156 · **Forks**: 2,258 · **Open issues**: 3,273 · **Contributors**: 658
+- **Stars**: 16,158 · **Forks**: 2,258 · **Open issues**: 3,273 · **Contributors**: 658
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 9 | 29 | 3 | 7 | 63 |
-| last60d | 2026-11-01 | 1 | 39 | 51 | 12 | 15 | 201 |
-| 90d | 2026-10-02 | 1 | 72 | 68 | 14 | 18 | 358 |
-| last180d | 2026-07-04 | 5 | 185 | 83 | 54 | 40 | 890 |
-| 360d | 2026-01-05 | 15 | 431 | 97 | 165 | 76 | 2315 |
-| last720d | 2025-01-10 | 20 | 616 | 108 | 289 | 153 | 3663 |
+| 30d | 2026-12-02 | 1 | 9 | 29 | 3 | 7 | 63 |
+| last60d | 2026-11-02 | 1 | 35 | 50 | 12 | 15 | 201 |
+| 90d | 2026-10-03 | 1 | 72 | 68 | 14 | 18 | 358 |
+| last180d | 2026-07-05 | 5 | 182 | 83 | 54 | 40 | 890 |
+| 360d | 2026-01-06 | 15 | 431 | 97 | 164 | 76 | 2315 |
+| last720d | 2025-01-11 | 20 | 615 | 108 | 289 | 153 | 3663 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for beets lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:05:42Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:37:02Z._
